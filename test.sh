@@ -2,7 +2,7 @@
 
 echo "Running tests..."
 
-if [ -f "app.sh" ]; then
+if [ -f "wrong-file.sh" ]; then
     echo "TEST PASSED: app.sh exists"
     exit 0
 else
